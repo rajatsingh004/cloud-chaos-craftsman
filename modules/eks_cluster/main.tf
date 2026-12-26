@@ -4,7 +4,7 @@
 #trivy:ignore:AVD-AWS-0104
 module "eks" {
   source  = "terraform-aws-modules/eks/aws"
-  version = "~> 20.0"
+  version = "~> 21.30"
 
   cluster_name    = var.cluster_name
   cluster_version = var.cluster_version
